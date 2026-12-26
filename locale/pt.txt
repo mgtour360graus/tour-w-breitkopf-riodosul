@@ -1,0 +1,85 @@
+#: locale=pt
+
+## Action
+
+### URL
+LinkBehaviour_EE59B479_B61B_9ACD_41DE_51B7E9160701.source = https://mgtour360.com.br/
+
+## Media
+
+### Title
+panorama_884FA040_8346_8AAD_41B9_70D493097008.label = Acesso à Ferramentaria
+panorama_884F6437_8345_8AD3_41CC_5D8CAF314FB4.label = Acesso à Sala de Montagem
+panorama_8842008E_834A_8BB4_41D8_789970912D4A.label = Administração
+panorama_88425339_834A_8EDF_41D0_0C609A982F3F.label = Administração
+panorama_8841EB11_8346_BEAC_41DC_40259849593B.label = Atendimento de Serviços
+panorama_8842E3E5_834B_8D74_41D0_0CCA3E4D28BF.label = Atendimento de Vendas
+panorama_88427321_834B_8EEC_41E0_258FC3E3EB3E.label = Atendimento de Vendas
+panorama_88455759_834D_B55F_41DE_8557C615D60D.label = Doca de Peças
+panorama_884DD665_8346_F774_41D4_F75354AA00C8.label = Entrada
+panorama_8F3B05E3_8346_956C_4178_6E8AB1727643.label = Entrada
+panorama_8841956A_834A_957C_41C4_4F05CD520BF4.label = Entrada
+panorama_8842768D_834A_97B7_41C2_55B6D30B0A36.label = Entrada do Showroom
+panorama_884508FD_834D_9B57_41D7_FB74849A92AF.label = Entrega Técnica
+panorama_88457720_834D_76ED_41DB_2A081B346391.label = Entrega Técnica
+panorama_88426AAD_834D_BFF7_41AF_E3038A7D70D5.label = Entrega Técnica
+panorama_884268A3_834A_BBF3_41DD_A3293EC53A81.label = Fachada
+panorama_884F51AB_8345_8DFC_41C4_07DB6961A373.label = Ferramentaria
+panorama_884FA120_8346_8AED_41DD_9B13B53F7014.label = Ferramentaria
+panorama_88416C8C_8347_9BB4_41C7_5538F2CF2BA1.label = Funilaria
+panorama_88415C61_8347_9B6C_41D4_4BF7951F955E.label = Funilaria
+panorama_884F0E69_8346_977C_41B1_9412D4FF1EC7.label = Lavação
+panorama_884F7F1F_8345_F6D4_41B9_A81A1ADC1E71.label = Lavação de Peças
+panorama_88426DF0_834A_F56D_41E0_59D738795D5C.label = PcD
+panorama_88420682_834A_97AD_41D4_9B87E296219D.label = Peças
+panorama_88411C8F_8347_BBB3_41C4_95807D2223A6.label = Pintura
+panorama_884EEDC3_8347_75B3_41C4_C0D1EF1EC918.label = Pintura e Ferramentas
+panorama_88450A93_834D_9FAC_41CF_3620D7D039F2.label = Pátio
+panorama_88417820_834A_BAEC_41A0_6D3C410911AE.label = Pátio de Caminhões Novos
+panorama_884228A3_834A_9BEC_41CF_CDCA6E5815CB.label = Pátio de Caminhões Novos
+panorama_8841B6F6_834A_F754_41BB_AFF247405210.label = Pátio de Caminhões Novos
+panorama_8841798A_834A_9DBC_41CE_16108F1B8D02.label = Pátio de Caminhões Novos
+panorama_8841D70C_8347_96B5_41D6_305EE8994489.label = Pátio de Serviços
+panorama_884F102F_8346_8AF4_41BE_D4957049B3C9.label = Pátio de Serviços
+panorama_884EABE1_8347_FD6F_41DD_FE0109FC4C48.label = Pátio de Serviços
+panorama_884EB9F5_8345_7D57_41C7_64217F73C620.label = Pós-Venda
+panorama_884EFC72_8345_9B6D_41DA_A68726ADE6FE.label = Pós-Venda
+panorama_884EDBAF_8345_BDF4_41D4_2B6C7299F423.label = Pós-Venda
+panorama_884FC98C_8346_9DB5_4192_2BB4FB100876.label = Pós-Venda
+panorama_884F94B1_8346_8BEC_4198_C0A4D9F36B11.label = Pós-Venda
+panorama_884F504A_8345_8ABD_41B6_A9C648222D2C.label = Pós-Venda
+panorama_884EDB01_8345_9EAC_41CD_2B9F2788795B.label = Pós-Venda
+panorama_884137A7_8346_95F3_41B8_231DD36D7145.label = Recepção de Serviços
+panorama_88455876_834A_9B54_41D4_9003B6875A2B.label = Recepção do Pós-Venda
+panorama_8845E999_834D_FDDC_41D1_C3496FB7264A.label = Sala de Eventos
+panorama_884556D1_834D_97AC_41DF_90E054B8FF1D.label = Sala de Eventos
+panorama_884F41F9_8345_8D5F_41D0_3483D52C7C72.label = Sala de Montagem
+panorama_88429C8E_834A_9BB5_41E0_30427A039747.label = Sala de Reuniões
+panorama_8842BFAD_834A_95F4_41D3_8323F63369A5.label = Sala do Diretor
+panorama_8841EE68_8346_977C_41C1_7F95FB9CCD0D.label = Sala do Gerente de Serviços
+panorama_8843F897_834B_7BD4_41C2_5E5AC952E145.label = Sala do Gerente de Vendas
+panorama_88417777_8347_B554_41D2_A9864769A274.label = Sala dos Motoristas
+panorama_88427477_834B_8B54_41D5_4BE9208B5682.label = Showroom de Vendas
+panorama_88423E37_834B_B6D4_41B7_093FEA395A9D.label = Showroom de Vendas
+panorama_884270CD_834B_8BB4_41DE_E3CEB91AC39A.label = Showroom de Vendas
+panorama_884204FC_834B_8B55_41BC_E3A9DAC9A9B3.label = Showroom de Vendas
+panorama_8842457A_834B_955C_41DA_77377303089B.label = Showroom de Vendas
+panorama_8841943E_834A_8AD4_41B2_823D48011FF6.label = Showroom de Vendas
+panorama_88425B83_834B_9DB3_41DA_CC50B5DFC652.label = Showroom de Vendas
+panorama_8842EA28_834A_BEFD_41D4_19B4133156BC.label = VWCO Shop
+panorama_88447690_834E_B7AC_41C1_D8FC6F2278C9.label = Vista Aérea
+panorama_8844675D_834E_9554_41C5_2CEB803093C8.label = Vista Aérea
+panorama_88413254_8347_8F54_41DB_A0C4D8367462.label = Volks Care
+
+## Right Click Menu
+
+### Text
+menuItem_E59EC7F7_B614_65C5_4131_7748CDF4E464.label = MG Tour 360 - mgtour360.com.br
+
+## Tour
+
+### Description
+tour.description = Faça um tour Virtual em 360 graus 
+
+### Title
+tour.name = W. Breitkopf Caminhões Rio do Sul
